@@ -1,7 +1,7 @@
 # Qlik Agents
 
 > [!NOTE]
-> **qlik-agents is superseded by [Qlik Advisor by Pupfish](https://github.com/Pupfish-LLC/qlik-advisor)** and gets no further updates. Qlik Advisor covers the same Qlik work with skills rewritten and tested on hard Qlik problems. It has no agents or pipeline. If you have qlik-agents installed, it keeps working. To switch, uninstall it with `/plugin uninstall qlik-agents` and install the new plugin with `/plugin install qlik-advisor@pupfish`.
+> **qlik-agents is superseded by [Qlik Advisor by Pupfish](https://github.com/Pupfish-LLC/qlik-advisor)** and gets no further updates. Qlik Advisor covers the same Qlik work with skills rewritten and tested on hard Qlik problems. It has no agents or pipeline yet. Many of the agentic components that were in qlik-agents will gradually be incorporated into Qlik Advisor. If you have qlik-agents installed, it keeps working. To switch, uninstall it with `/plugin uninstall qlik-agents` and install the new plugin with `/plugin install qlik-advisor@pupfish`.
 
 A Claude Code plugin that runs a multi-agent development pipeline for Qlik Sense. You provide source materials and requirements. The pipeline produces production-grade load scripts, expressions, visualization specifications, QA reports, and documentation through a structured 9-phase workflow.
 
